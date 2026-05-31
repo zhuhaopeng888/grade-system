@@ -1,0 +1,25 @@
+# IDE 
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Python/Java 
+__pycache__/
+*.pyc
+*.class
+*.jar
+
+# 
+.DS_Store
+Thumbs.db
+
+# 
+config/prod.ini
+*.key
+*.pem
+
+# 
+*.tmp
+*.log
+
